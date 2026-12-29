@@ -3,7 +3,7 @@
 Бэктест стратегий MoonBot с веб-интерфейсом. Windows x64.
 
 ## Установка
-1. Скачайте `mbbt.exe` из [последнего выпуска](https://github.com/kebiua/mbbt-releases/releases/latest).
+1. Скачайте [`mbbt.exe`](https://github.com/kebiua/mbbt-releases/raw/main/mbbt.exe).
 2. Положите в отдельную папку (не в `Program Files`) и запустите двойным щелчком.
 
 Движок MoonBacktest и данные биржи скачиваются сами, нужен интернет.
